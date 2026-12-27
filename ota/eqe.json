@@ -1,1 +1,17 @@
-[]
+[
+  {
+    "datetime": 1798332179,
+    "version": "1.2",
+    "type": "OFFICIAL",
+    "files": [
+      {
+        "filename": "ValkyOS-1.2-20261226_224813-eqe.zip",
+        "size": 1792153076,
+        "sha256": "ddc9290b42d04911a06d650adf8b37bd6477ec6e3211fa57d72c790a86104af7",
+        "url": "https://pub-bcd11709fb5742f1ae77b414bff73a7d.r2.dev/ValkyOS/ValkyOS-1.2-20261226_224813-eqe.zip",
+        "os_patch_level": "2026-12-01",
+        "os_sdk_level": 37
+      }
+    ]
+  }
+]
